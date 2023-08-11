@@ -58,9 +58,44 @@ The length of 1st TCP segments is 565 bytes and following 5 TCP segments is 1460
 
 
 
+h. Are there any retransmitted segments in the trace file? What did you check for (in the trace)
+in order to answer this question?
+
+* There are no retransmitted segments in the trace files since in the time sequence graph(Stevens) all sequence numbers are monotonically increasing. 
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/92364d94-f72e-40d1-92d0-8e3844964612)
+
+
+i. What is the throughput (bytes transferred per unit time) for the TCP connection? Explain
+how you calculated this value.
 
 
 
 
+***
 
 
+
+UDP protocol
+
+
+j. Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields.
+
+There are four files in the UDP header namely 
+* Source port
+* Destination port 
+* Length 
+* Checksum
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/bdf41aca-0ef2-4597-9dc9-100d08310e19)
+
+k. By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields.
+
+* UDP Header Length = Source Port (2 bytes) + Destination Port (2 bytes) + Length Field (2 bytes) + Checksum field (2 bytes) = 8 bytes
+
+l. The value in the Length field is the length of what? Verify your claim with your captured UDP packet.
+
+* The value in the length ﬁeld, in the example below it is 46, is the sum of the 8 header bytes and the remaining data bytes encapsulated in the packet.
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/3dfc51be-fcb8-4da5-90f6-512798449656)
