@@ -33,6 +33,29 @@ d. What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu t
    * The value of the Acknowledgement field in the SYNACK segment is 1.The value of the ACKnowledgement field in the SYNACK segment is determined by Gaia.cs.unmass.edu by adding 1 to the initial sequence number of SYN segment from the client computer(sequence number of SYN segment initiated by client is 0)
 
 
+e. What is the sequence number of the TCP segment containing the HTTP POST command? Note that in order to find the POST command, you’ll need to dig into the packet content field at the bottom of the Wireshark window, looking for a segment with a “POST” within its DATA field.
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/1b8b45c0-2302-458c-96c1-766e507502bb)
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/69444102-67cc-4ee7-879c-77b88daa4cf2)
+
+  
+  * Sequence Number: 1    (relative sequence number)
+
+f. Plot the RTT graph using Wireshark.
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/8d84c1ae-7663-474a-94ab-445100c065c3)
+
+g. What is the length of each of the first six TCP segments (HTTP POST)?
+
+
+The length of 1st TCP segments is 565 bytes and following 5 TCP segments is 1460 bytes
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/6d1c8bfc-74c3-4470-bf6b-48c8bae9026f)
+
 
 
 
