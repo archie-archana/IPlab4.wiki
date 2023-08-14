@@ -70,6 +70,10 @@ in order to answer this question?
 i. What is the throughput (bytes transferred per unit time) for the TCP connection? Explain
 how you calculated this value.
 
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/bb9de74b-fdf9-45a5-82c8-33e3079c0600)
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/7a3d7893-4100-4f7b-90e0-dff3178d9ef1)
 
 
 
@@ -99,3 +103,23 @@ l. The value in the Length field is the length of what? Verify your claim with y
 * The value in the length ﬁeld, in the example below it is 46, is the sum of the 8 header bytes and the remaining data bytes encapsulated in the packet.
 
 ![image](https://github.com/archie-archana/IPlab4/assets/140914702/3dfc51be-fcb8-4da5-90f6-512798449656)
+
+m. What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation.
+
+Protocol number in decimal is 17.
+Protocol number in hexadecimal is 11.
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/6c8190ce-b089-4ba1-8934-b594fd5ddc51)
+
+n. Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets.
+
+The source port number from the source IP sends the request packet to the destination IP’s destination port number. During the sending of a response, the source IP that sent the request packet becomes the destination and it’s source port becomes the destination port. The response sender’s IP and port number turns to the source.
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/b8875437-c2c9-4274-a7e8-6237ad5fd14f)
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/1199a6a7-b5de-47e3-b1e8-8b9ba1305c9b)
+
+
+![image](https://github.com/archie-archana/IPlab4/assets/140914702/8e82bb16-8f40-4e9c-a8b3-cfc13a132543)
+
