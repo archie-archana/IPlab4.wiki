@@ -70,6 +70,17 @@ in order to answer this question?
 i. What is the throughput (bytes transferred per unit time) for the TCP connection? Explain
 how you calculated this value.
 
+Throughput is the Calculation of successful data transferred from source to destination within the time period. Higher Throughput means reliable fast data transfer
+*  the First ACK Packet (1 Byte No.4 Segment) and Last ACK Packet (164091 Bytes No.203 Segment)
+
+* Difference Between Them Total Data = 164091 - 1 = 164090.
+ 
+Total Transmission time can be calculated by the Difference of Time in First ACK Segment (0.026477 seconds in No.4 Segment) and the Time in Last ACK Segment (5.455830 seconds in No.203 Segment)
+
+* Total time is 5.455830 - 0.026477 = 5.4294.
+    Throughput of this TCP Connection = Total Data Transmitted / Total Time.
+    Throughput = 164090 / 5.4294 = 30222 Bytes/Sec
+
 ![image](https://github.com/archie-archana/IPlab4/assets/140914702/bb9de74b-fdf9-45a5-82c8-33e3079c0600)
 
 
